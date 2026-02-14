@@ -1,0 +1,108 @@
+{
+  "hero": {
+    "eyebrow": "Blues • Rock • Beyond",
+    "title": "Appalachian Moon",
+    "lead": "Raw grooves, smoky vocals, and genre-bending riffs born in the hills. Built for late nights, loud rooms, and open skies.",
+    "primaryCta": {
+      "label": "Listen",
+      "href": "#music"
+    },
+    "secondaryCta": {
+      "label": "Book the band",
+      "href": "#contact"
+    }
+  },
+  "sections": {
+    "music": {
+      "title": "Latest Tracks",
+      "subtitle": "Drop into the current set or add your own player links."
+    },
+    "gallery": {
+      "title": "Photo Gallery",
+      "subtitle": "Drag new shots into media/ and add a line in assets/data/gallery.json to publish."
+    },
+    "videos": {
+      "title": "Live & Studio Video",
+      "subtitle": "Link your YouTube, Vimeo, or self-hosted clips by updating assets/data/videos.json."
+    },
+    "tour": {
+      "title": "Tour",
+      "subtitle": "New dates, fresh rooms, same fire."
+    },
+    "epk": {
+      "title": "EPK",
+      "subtitle": "Downloads and essentials for promoters, press, and venues."
+    },
+    "support": {
+      "title": "Support",
+      "subtitle": "Tip the band and keep the wheels turning."
+    },
+    "contact": {
+      "title": "Contact",
+      "subtitle": "Reach out for bookings, press, or collaborations."
+    }
+  },
+  "contact": {
+    "formAction": ""
+  },
+  "support": {
+    "cashapp": "",
+    "venmo": "",
+    "paypal": ""
+  },
+  "epk": {
+    "onesheet": "",
+    "stagePlot": "",
+    "techRider": "",
+    "pressPhotos": "",
+    "atAGlance": [
+      "Based in Knoxville, TN",
+      "Genres: Country • Southern Rock • Blues",
+      "For: Clubs, festivals, private events, support slots",
+      "Contact: booking@appalachianmoon.com"
+    ]
+  },
+  "socials": [],
+  "tracks": [
+    {
+      "title": "Indigo Mixdown (IronWorks)",
+      "platform": "Download",
+      "url": "media/audio/IronWorks/IndigoMixdown.wav"
+    },
+    {
+      "title": "You Say - Take 1 (WAV)",
+      "platform": "Download",
+      "url": "media/audio/IronWorks/YouSay_Take1.WAV"
+    }
+  ],
+  "heroImages": [
+  {
+    "src": "media/images/appmoongroupauditorium.jpg",
+    "posX": 50,
+    "posY": 50,
+    "scale": 115
+  },
+  {
+    "src": "media/images/appmoongroupwoods.jpg",
+    "posX": 50,
+    "posY": 50,
+    "scale": 115
+  },
+  {
+    "src": "media/images/blueplategroup.jpg",
+    "posX": 50,
+    "posY": 50,
+    "scale": 115
+  }
+  ],
+  "tour": [
+    {
+      "city": "Knoxville",
+      "venue": "Ale Rae's",
+      "datetime": "January 10 :: 7pm - 10pm",
+      "linkLabel": "Venue Link",
+      "linkUrl": "#"
+    }
+  ],
+  "": "Contact: musicbylorilynn@gmail.com"
+}

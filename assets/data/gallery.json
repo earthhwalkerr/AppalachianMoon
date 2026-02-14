@@ -1,0 +1,27 @@
+[
+  { "src": "media/images/AppMoon_Logo_Black.png", "title": "Logo - Black", "caption": "Primary mark on light backgrounds", "alt": "Appalachian Moon logo black" },
+  { "src": "media/images/AppMoon_Logo_White.png", "title": "Logo - White", "caption": "Inverse mark on dark backgrounds", "alt": "Appalachian Moon logo white" },
+
+  { "src": "media/images/appmoongroupauditorium.jpg", "title": "Auditorium group", "caption": "Full band in the house lights", "alt": "Band photo in auditorium" },
+  { "src": "media/images/appmoongroupwoods.jpg", "title": "Wooded session", "caption": "Roots in the hills", "alt": "Band in woods" },
+  { "src": "media/images/appmoongroup2.jpg", "title": "Portrait two", "caption": "Casual portrait", "alt": "Band portrait" },
+  { "src": "media/images/appmoongroup3.jpg", "title": "Portrait three", "caption": "Casual portrait", "alt": "Band portrait" },
+  { "src": "media/images/blueplategroup.jpg", "title": "Blue Plate stage", "caption": "Live stage energy", "alt": "Band on stage" },
+  { "src": "media/images/blueplategroup2.jpg", "title": "Blue Plate closer", "caption": "Tight frame live", "alt": "Band close-up on stage" },
+  { "src": "media/images/blueplatetransition.jpg", "title": "Blue Plate transition", "caption": "Stage transition moment", "alt": "Band during transition" },
+  { "src": "media/images/fbfrontpageBig.jpg", "title": "Front page feature", "caption": "Promo still", "alt": "Group promotional photo" },
+  { "src": "media/images/group1.jpg", "title": "Green room laugh", "caption": "Candid before the set", "alt": "Band laughing backstage" },
+  { "src": "media/images/groupad1.jpg", "title": "Poster-ready", "caption": "Clean promo composition", "alt": "Band posed for promo" },
+  { "src": "media/images/groupappmoonwoods.jpg", "title": "Woods walk", "caption": "Walking the ridge", "alt": "Band walking in woods" },
+  { "src": "media/images/groupshanelaugh.jpg", "title": "Stage banter", "caption": "Mid-set grin", "alt": "Band member laughing on stage" },
+  { "src": "media/images/momshane1.jpg", "title": "Road family", "caption": "Crew and kin around the music", "alt": "Two people smiling near stage" },
+  { "src": "media/images/momshane2.jpg", "title": "After-show glow", "caption": "Post-set smiles", "alt": "Two people posing after show" },
+  { "src": "media/images/momshanebrickwall.jpg", "title": "Brick wall portrait", "caption": "Classic Americana backdrop", "alt": "Portrait against brick wall" },
+  { "src": "media/images/momsmile.jpg", "title": "Smile in the crowd", "caption": "Audience energy up front", "alt": "Person smiling at show" },
+  { "src": "media/images/shanemomrock.jpg", "title": "Rock handshake", "caption": "Friends of the band", "alt": "Two people rocking together" },
+  { "src": "media/images/thehutgroup.jpg", "title": "The Hut stage", "caption": "Small-room electric set", "alt": "Band performing at The Hut" },
+  { "src": "media/images/waterfrontgroup.jpg", "title": "Waterfront night", "caption": "Outdoor show by the water", "alt": "Band at waterfront venue" },
+
+  { "src": "media/images/30fd01335275fae6.jpg", "title": "Upload 30fd01335275fae6", "caption": "Uploaded photo", "alt": "Uploaded photo" },
+  { "src": "media/images/361123c0adc3b781.webp", "title": "Upload 361123c0adc3b781", "caption": "Uploaded photo", "alt": "Uploaded photo" }
+]

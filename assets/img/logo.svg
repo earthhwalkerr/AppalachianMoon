@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" role="img" aria-labelledby="title desc">
+  <title id="title">Appalachian Moon</title>
+  <desc id="desc">A stylized moon crest with a mountain line.</desc>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4de1c1" />
+      <stop offset="100%" stop-color="#f35f8c" />
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="179" height="39" rx="12" ry="12" fill="none" stroke="rgba(255,255,255,0.14)" />
+  <g transform="translate(14 8)">
+    <circle cx="16" cy="12" r="12" fill="url(#g)" opacity="0.9" />
+    <path d="M0 24c6-5 12-7 18-4s12-1 18-6" fill="none" stroke="#f7f9ff" stroke-width="2" stroke-linecap="round" />
+    <path d="M6 20l4-4 4 3 4-5 4 3" fill="none" stroke="#f7f9ff" stroke-width="2" stroke-linecap="round" />
+  </g>
+  <text x="60" y="25" fill="#f7f9ff" font-family="'Space Grotesk', 'Archivo', system-ui, sans-serif" font-size="18" font-weight="700" letter-spacing="0.5" >Appalachian Moon</text>
+</svg>

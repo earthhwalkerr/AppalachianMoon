@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appalachian Moon | Official Site</title>
+  <meta name="description" content="Appalachian Moon — blues, rock, and genre-bending music. Listen, watch, and contact the band for shows and collaborations.">
+  <meta property="og:title" content="Appalachian Moon | Official Site">
+  <meta property="og:description" content="Blues, southern rock, and country from Knoxville. Listen, watch, book, and support the band.">
+  <meta property="og:image" content="/media/appmoongroupauditorium.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://your-site-url.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Appalachian Moon | Official Site">
+  <meta name="twitter:description" content="Listen, watch, book, and support Appalachian Moon.">
+  <meta name="twitter:image" content="/media/appmoongroupauditorium.jpg">
+  <link rel="icon" href="/media/images/AppMoon_Logo_White.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="/" aria-label="Appalachian Moon home">
+      <img src="/media/images/AppMoon_Logo_White.png" alt="Appalachian Moon logo" loading="lazy">
+      <span>Appalachian Moon</span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">☰</button>
+      <div id="nav-menu" class="nav-menu">
+        <a href="#music">Music</a>
+        <a href="#gallery">Photos</a>
+        <a href="#videos">Videos</a>
+        <a href="#tour">Tour</a>
+        <a href="#epk">EPK</a>
+        <a href="#support">Support</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-arrows" aria-hidden="true">
+        <button class="hero-arrow" id="hero-prev" type="button" aria-label="Previous hero image">‹</button>
+        <button class="hero-arrow" id="hero-next" type="button" aria-label="Next hero image">›</button>
+      </div>
+      <div class="hero-content">
+        <p class="eyebrow" data-content="hero.eyebrow">Blues • Rock • Beyond</p>
+        <h1 data-content="hero.title">Appalachian Moon</h1>
+        <p class="lead" data-content="hero.lead">Raw grooves, smoky vocals, and genre-bending riffs born in the hills. Built for late nights, loud rooms, and open skies.</p>
+        <div class="cta-group">
+          <a class="btn primary" data-content="hero.primaryCta.label" href="#music">Listen</a>
+          <a class="btn ghost" data-content="hero.secondaryCta.label" href="#contact">Book the band</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="music" class="panel">
+      <div class="panel-header">
+        <h2 data-content="sections.music.title">Latest Tracks</h2>
+        <p data-content="sections.music.subtitle">Drop into the current set or add your own player links.</p>
+      </div>
+      <div class="music-grid">
+        <article class="card" id="featured-track-card">
+          <h3>Featured Track</h3>
+          <p class="muted">Play the latest upload or pin your headliner.</p>
+          <div class="embed-frame" id="featured-track-embed"></div>
+        </article>
+        <article class="card">
+          <h3>Latest Tracks</h3>
+          <div id="track-list" class="track-list"></div>
+          <div class="empty-state" data-empty-tracks hidden>
+            <p>No tracks yet. Add them in the admin dashboard.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="gallery" class="panel">
+      <div class="panel-header">
+        <h2 data-content="sections.gallery.title">Photo Gallery</h2>
+        <p data-content="sections.gallery.subtitle">Drag new shots into <strong>media/</strong> and add a line in <strong>assets/data/gallery.json</strong> to publish.</p>
+      </div>
+      <div id="gallery-preview" class="preview" aria-live="polite">
+        <div class="preview-media" id="gallery-preview-media" role="img" aria-label="Gallery preview"></div>
+        <div class="preview-meta">
+          <h3 class="preview-title"></h3>
+          <p class="preview-caption"></p>
+        </div>
+        <div class="preview-actions">
+          <button class="btn small ghost" id="gallery-fullscreen" type="button">Fullscreen</button>
+        </div>
+      </div>
+      <div class="thumb-nav">
+        <button class="thumb-arrow" id="gallery-thumb-prev" aria-label="Previous photos">‹</button>
+        <div id="gallery-thumbs" class="thumb-strip" aria-label="Gallery thumbnails"></div>
+        <button class="thumb-arrow" id="gallery-thumb-next" aria-label="Next photos">›</button>
+      </div>
+      <div class="empty-state" data-empty-gallery hidden>
+        <p>No photos yet. Drop images into <strong>media/</strong> and list them in <strong>assets/data/gallery.json</strong>.</p>
+      </div>
+    </section>
+
+    <section id="videos" class="panel">
+      <div class="panel-header">
+        <h2 data-content="sections.videos.title">Live & Studio Video</h2>
+        <p data-content="sections.videos.subtitle">Link your YouTube, Vimeo, or self-hosted clips by updating <strong>assets/data/videos.json</strong>.</p>
+      </div>
+      <div id="video-preview" class="preview" aria-live="polite">
+        <div class="preview-media" id="video-preview-media"></div>
+        <div class="preview-meta">
+          <h3 class="preview-title"></h3>
+          <p class="preview-caption"></p>
+        </div>
+      </div>
+      <div class="thumb-nav">
+        <button class="thumb-arrow" id="video-thumb-prev" aria-label="Previous videos">‹</button>
+        <div id="video-thumbs" class="thumb-strip" aria-label="Video thumbnails"></div>
+        <button class="thumb-arrow" id="video-thumb-next" aria-label="Next videos">›</button>
+      </div>
+      <div class="empty-state" data-empty-videos hidden>
+        <p>No videos yet. Add entries to <strong>assets/data/videos.json</strong> with a thumbnail and link.</p>
+      </div>
+    </section>
+
+    <section id="epk" class="panel">
+      <div class="panel-header">
+        <h2 data-content="sections.epk.title">EPK</h2>
+        <p data-content="sections.epk.subtitle">Downloads and essentials for promoters, press, and venues.</p>
+      </div>
+      <div class="epk-grid">
+        <article class="card epk-card">
+          <div class="card-head">
+            <p class="eyebrow">Download Kit</p>
+            <h3>Assets & Riders</h3>
+            <p class="muted">High-res logo, stage plot, tech rider, press photos, and one-sheet.</p>
+          </div>
+          <div class="epk-actions">
+            <ul class="epk-list" id="epk-downloads"></ul>
+          </div>
+        </article>
+        <article class="card epk-card">
+          <div class="card-head">
+            <p class="eyebrow">At a Glance</p>
+            <h3>Highlights</h3>
+            <p class="muted">Quick booking context for talent buyers and press.</p>
+          </div>
+          <ul id="epk-facts" class="epk-facts"></ul>
+        </article>
+      </div>
+      <div class="empty-state" data-empty-epk hidden>
+        <p>No EPK links yet. Add them in the admin dashboard.</p>
+      </div>
+    </section>
+
+    <section id="tour" class="panel">
+      <div class="panel-header">
+        <h2 data-content="sections.tour.title">Upcoming Shows</h2>
+        <p data-content="sections.tour.subtitle">Keep dates fresh. Swap city, venue, and ticket links in the HTML or wire to your calendar feed.</p>
+      </div>
+      <div id="tour-list" class="tour-list" aria-live="polite"></div>
+      <div class="empty-state" data-empty-tour hidden>
+        <p>No shows announced. Add dates in assets/data/content.json.</p>
+      </div>
+    </section>
+
+    <section id="support" class="panel support-panel">
+      <div class="panel-header">
+        <h2 data-content="sections.support.title">Tip Jar</h2>
+        <p data-content="sections.support.subtitle">Support the band directly via your favorite app.</p>
+      </div>
+      <div id="support-links" class="support-grid" aria-live="polite"></div>
+      <div class="empty-state" data-empty-support hidden>
+        <p>No payment links yet. Add Cash App, Venmo, or PayPal in the admin dashboard.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="panel contact-panel">
+      <div class="panel-header">
+        <h2 data-content="sections.contact.title">Contact & Booking</h2>
+        <p data-content="sections.contact.subtitle">Reach the band for shows, collaborations, licensing, or press.</p>
+      </div>
+      <div class="contact-grid">
+        <div>
+          <h3>Social</h3>
+          <ul id="social-list" class="social-list"></ul>
+        </div>
+        <div>
+          <h3>Booking Form</h3>
+          <form id="contact-form" class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+            <label>
+              Name
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" required>
+            </label>
+            <label>
+              Message
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button type="submit" class="btn primary">Send</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Appalachian Moon. All rights reserved.</p>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden>
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Close">×</button>
+      <img alt="Expanded media">
+      <div>
+        <h3 class="lightbox-title"></h3>
+        <p class="lightbox-caption"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

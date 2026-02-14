@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Appalachian Crossroads (Ridgerunners)",
+    "description": "Full band capture from Ridgerunners",
+    "url": "media/video/Appalachian Crossroads live Ridgerunners.mp4"
+  },
+  {
+    "title": "Indigo Clip (IronWorks)",
+    "description": "Tight cut from IronWorks session",
+    "url": "media/video/IronWorks_Indigo_Clip.mp4"
+  },
+  {
+    "title": "You Say (Promo)",
+    "description": "Promo cut for socials",
+    "url": "media/video/LoriLynn_YouSay.mov"
+  },
+  {
+    "title": "You Say - Take 1",
+    "description": "Live take with crowd audio",
+    "url": "media/video/YouSay_Take1.mp4"
+  },
+  {
+    "title": "Stage Cam - Take 1",
+    "description": "Raw capture from the room",
+    "url": "media/video/IMG_4279-004.MOV"
+  },
+  {
+    "title": "IronWorks + Grill (Tellico Plains)",
+    "description": "Live room video with board mix",
+    "url": "media/audio/IronWorks/Ironworks+grill+Tellico+Plains.mp4"
+  },
+  {
+    "title": "YouTube Feature",
+    "description": "Example YouTube embed slot",
+    "embed": "<iframe width=\"560\" height=\"315\" src=\"https://www.youtube.com/embed/dQw4w9WgXcQ\" title=\"YouTube video player\" frameborder=\"0\" allow=\"accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen></iframe>"
+  }
+]

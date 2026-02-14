@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Appalachian Moon Admin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div id="login-gate" class="login-gate" hidden>
+    <form id="login-form" class="login-card">
+      <div class="login-head">
+        <h3>Admin Login</h3>
+        <p class="muted">Sign in with your dashboard credentials or recovery code.</p>
+      </div>
+      <label>Username <input name="user" type="text" autocomplete="username"></label>
+      <label>Password <input name="password" type="password" autocomplete="current-password"></label>
+      <label>Recovery Code (optional) <input name="recovery" type="text" autocomplete="off"></label>
+      <div class="actions-row">
+        <button class="btn primary" type="submit">Login</button>
+        <p class="status" data-status="login"></p>
+      </div>
+    </form>
+  </div>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <p class="eyebrow">Appalachian Moon</p>
+        <h1>Admin</h1>
+        <p class="muted">Manage hero, media, and links.</p>
+      </div>
+      <nav class="side-nav">
+        <button class="nav-link active" data-nav="panel-content">Content</button>
+        <button class="nav-link" data-nav="panel-tracks">Tracks</button>
+        <button class="nav-link" data-nav="panel-tour">Tour</button>
+        <button class="nav-link" data-nav="panel-socials">Socials</button>
+        <button class="nav-link" data-nav="panel-payments">Payments</button>
+        <button class="nav-link" data-nav="panel-epk">EPK</button>
+        <button class="nav-link" data-nav="panel-gallery">Gallery</button>
+        <button class="nav-link" data-nav="panel-videos">Videos</button>
+        <button class="nav-link" data-nav="panel-credentials">Admin Access</button>
+      </nav>
+      <a class="btn primary full" href="/" target="_blank" rel="noreferrer">View site →</a>
+    </aside>
+
+    <div class="admin-main">
+      <header class="page-head">
+        <div>
+          <h2>Dashboard</h2>
+          <p class="muted">Clean, grouped sections with previews. Use relative asset paths like <code>media/your-file.jpg</code>.</p>
+        </div>
+      </header>
+
+      <div class="panel-stack">
+        <details class="panel" id="panel-content" open>
+          <summary>
+            <div>
+              <h3>Content & Hero</h3>
+              <p class="muted">Hero copy, CTAs, rotation images, and section headings.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <form id="content-form" class="stack">
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Hero Text</h4>
+                  <p class="muted">Update the hero copy and buttons.</p>
+                </div>
+                <div class="grid two">
+                  <label>Eyebrow <input name="hero.eyebrow" type="text"></label>
+                  <label>Title <input name="hero.title" type="text"></label>
+                </div>
+                <label>Lead <textarea name="hero.lead" rows="2"></textarea></label>
+                <div class="split">
+                  <label>Primary CTA Label <input name="hero.primaryCta.label" type="text"></label>
+                  <label>Primary CTA Href <input name="hero.primaryCta.href" type="text"></label>
+                </div>
+                <div class="split">
+                  <label>Secondary CTA Label <input name="hero.secondaryCta.label" type="text"></label>
+                  <label>Secondary CTA Href <input name="hero.secondaryCta.href" type="text"></label>
+                </div>
+              </div>
+
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Hero Images (rotation order)</h4>
+                  <p class="muted">Adjust crop with sliders and see a live preview.</p>
+                </div>
+                <div id="hero-images-admin" class="list"></div>
+                <button class="btn ghost" type="button" id="add-hero-image">+ Add hero image</button>
+              </div>
+
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Section Labels</h4>
+                  <p class="muted">Headlines for each homepage section.</p>
+                </div>
+                <div class="grid two">
+                  <label>Music Title <input name="sections.music.title" type="text"></label>
+                  <label>Music Subtitle <input name="sections.music.subtitle" type="text"></label>
+                  <label>Gallery Title <input name="sections.gallery.title" type="text"></label>
+                  <label>Gallery Subtitle <input name="sections.gallery.subtitle" type="text"></label>
+                  <label>Videos Title <input name="sections.videos.title" type="text"></label>
+                  <label>Videos Subtitle <input name="sections.videos.subtitle" type="text"></label>
+                  <label>Tour Title <input name="sections.tour.title" type="text"></label>
+                  <label>Tour Subtitle <input name="sections.tour.subtitle" type="text"></label>
+                  <label>EPK Title <input name="sections.epk.title" type="text"></label>
+                  <label>EPK Subtitle <input name="sections.epk.subtitle" type="text"></label>
+                  <label>Contact Title <input name="sections.contact.title" type="text"></label>
+                  <label>Contact Subtitle <input name="sections.contact.subtitle" type="text"></label>
+                </div>
+              </div>
+
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Contact Form</h4>
+                  <p class="muted">Formspree or custom endpoint.</p>
+                </div>
+                <label>Form Action URL <input name="contact.formAction" type="text"></label>
+              </div>
+
+              <div class="actions-row">
+                <button type="submit" class="btn primary">Save Content</button>
+                <p class="status" data-status="content"></p>
+              </div>
+            </form>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-tour">
+          <summary>
+            <div>
+              <h3>Tour Dates</h3>
+              <p class="muted">Manage upcoming shows.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <div id="tour-list-admin" class="list"></div>
+            <div class="actions-row">
+              <div class="inline-actions">
+                <button class="btn ghost" id="add-tour">+ Add show</button>
+                <button class="btn primary" id="save-tour">Save Tour</button>
+              </div>
+              <p class="status" data-status="tour"></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-socials">
+          <summary>
+            <div>
+              <h3>Social Links</h3>
+              <p class="muted">Nav icons and outbound links.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <div id="social-list-admin" class="list"></div>
+            <div class="actions-row">
+              <div class="inline-actions">
+                <button class="btn ghost" id="add-social">+ Add social</button>
+                <button class="btn primary" id="save-social">Save Socials</button>
+              </div>
+              <p class="status" data-status="social"></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-tracks">
+          <summary>
+            <div>
+              <h3>Latest Tracks</h3>
+              <p class="muted">Manage featured and supporting tracks with links or embeds.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <div id="track-list-admin" class="list"></div>
+            <div class="actions-row">
+              <div class="inline-actions">
+                <button class="btn ghost" id="add-track">+ Add track</button>
+                <button class="btn primary" id="save-tracks">Save Tracks</button>
+              </div>
+              <p class="status" data-status="tracks"></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-payments">
+          <summary>
+            <div>
+              <h3>Payments</h3>
+              <p class="muted">Cash App, Venmo, and PayPal links for the tip jar.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <form id="payments-form" class="stack">
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Tip Jar Links</h4>
+                  <p class="muted">Use full URLs (e.g., https://cash.app/$name).</p>
+                </div>
+                <label>Cash App URL <input name="support.cashapp" type="text" placeholder="https://cash.app/$band"></label>
+                <label>Venmo URL <input name="support.venmo" type="text" placeholder="https://venmo.com/u/band"></label>
+                <label>PayPal URL <input name="support.paypal" type="text" placeholder="https://paypal.me/band"></label>
+              </div>
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Section Copy</h4>
+                  <p class="muted">Heading and subtitle for the Support section.</p>
+                </div>
+                <label>Title <input name="sections.support.title" type="text"></label>
+                <label>Subtitle <input name="sections.support.subtitle" type="text"></label>
+              </div>
+              <div class="actions-row">
+                <button class="btn primary" type="submit">Save Payments</button>
+                <p class="status" data-status="support"></p>
+              </div>
+            </form>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-epk">
+          <summary>
+            <div>
+              <h3>EPK</h3>
+              <p class="muted">One-sheet, stage plot, tech rider, and press photos.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <form id="epk-form" class="stack">
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Downloads</h4>
+                  <p class="muted">Upload files and paste their relative links.</p>
+                </div>
+                <label>One-sheet URL <input name="epk.onesheet" type="text" placeholder="media/one-sheet.pdf"></label>
+                <div class="inline upload-row">
+                  <label>Upload one-sheet (PDF)
+                    <input type="file" accept="application/pdf" data-upload="epk" data-field="epk.onesheet">
+                  </label>
+                  <p class="status inline-status" data-upload-status="epk-onesheet"></p>
+                </div>
+                <label>Stage Plot URL <input name="epk.stagePlot" type="text" placeholder="media/stage-plot.pdf"></label>
+                <div class="inline upload-row">
+                  <label>Upload stage plot (PDF)
+                    <input type="file" accept="application/pdf" data-upload="epk" data-field="epk.stagePlot">
+                  </label>
+                  <p class="status inline-status" data-upload-status="epk-stagePlot"></p>
+                </div>
+                <label>Tech Rider URL <input name="epk.techRider" type="text" placeholder="media/tech-rider.pdf"></label>
+                <div class="inline upload-row">
+                  <label>Upload tech rider (PDF)
+                    <input type="file" accept="application/pdf" data-upload="epk" data-field="epk.techRider">
+                  </label>
+                  <p class="status inline-status" data-upload-status="epk-techRider"></p>
+                </div>
+                <label>Press Photos URL <input name="epk.pressPhotos" type="text" placeholder="media/press-photos.zip"></label>
+                <div class="inline upload-row">
+                  <label>Upload press photos (ZIP)
+                    <input type="file" accept="application/zip" data-upload="epk" data-field="epk.pressPhotos">
+                  </label>
+                  <p class="status inline-status" data-upload-status="epk-pressPhotos"></p>
+                </div>
+              </div>
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>At a Glance</h4>
+                  <p class="muted">Quick facts shown in the Highlights card.</p>
+                </div>
+                <div id="epk-glance-admin" class="list"></div>
+                <button class="btn ghost" type="button" id="add-epk-glance">+ Add fact</button>
+              </div>
+              <div class="actions-row">
+                <button class="btn primary" type="submit">Save EPK</button>
+                <p class="status" data-status="epk"></p>
+              </div>
+            </form>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-gallery">
+          <summary>
+            <div>
+              <h3>Gallery</h3>
+              <p class="muted">Image thumbnails with quick previews.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <div id="gallery-list-admin" class="list"></div>
+            <div class="actions-row">
+              <div class="inline-actions">
+                <button class="btn ghost" id="add-gallery">+ Add image</button>
+                <button class="btn primary" id="save-gallery">Save Gallery</button>
+              </div>
+              <p class="status" data-status="gallery"></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-videos">
+          <summary>
+            <div>
+              <h3>Videos</h3>
+              <p class="muted">Upload URLs or embeds with preview thumbs.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <div id="video-list-admin" class="list"></div>
+            <div class="actions-row">
+              <div class="inline-actions">
+                <button class="btn ghost" id="add-video">+ Add video</button>
+                <button class="btn primary" id="save-video">Save Videos</button>
+              </div>
+              <p class="status" data-status="video"></p>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="panel-credentials">
+          <summary>
+            <div>
+              <h3>Admin Access</h3>
+              <p class="muted">Update the username and password for this dashboard.</p>
+            </div>
+          </summary>
+          <div class="panel-body">
+            <form id="creds-form" class="stack">
+              <div class="fieldset">
+                <div class="fieldset-head">
+                  <h4>Login Credentials</h4>
+                  <p class="muted">Applies instantly after saving. Keep them safe.</p>
+                </div>
+                <label>Username <input name="user" type="text" autocomplete="username"></label>
+                <label>Password <input name="password" type="password" autocomplete="new-password" placeholder="Enter a new password"></label>
+                <label>Recovery Code <input name="recovery" type="text" autocomplete="off" placeholder="Optional backup code"></label>
+                <p class="muted small">If the password is lost, visit <code>/admin?recovery=YOURCODE</code> to get back in. Do not reuse your password here.</p>
+              </div>
+              <div class="actions-row">
+                <button class="btn primary" type="submit">Save Login</button>
+                <p class="status" data-status="creds"></p>
+              </div>
+            </form>
+          </div>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js" defer></script>
+</body>
+</html>
